@@ -5,11 +5,11 @@
   "main": "app.js",
   "private": true,
   "dependencies": {
-    "fastify": "1.13.3",
-    "handlebars": "4.0.14",
-    "knex": "0.16.3",
-    "mongodb": "3.1.10",
-    "mysql2": "1.6.4",
+    "fastify": "5.12.6",
+    "handlebars": "4.7.10",
+    "knex": "2.4.0",
+    "mongodb": "3.1.13",
+    "mysql2": "3.25.0",
     "pg": "7.7.1",
     "point-of-view": "2.1.0"
   }
